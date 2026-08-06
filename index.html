@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#120c16" />
+  <title>Happy Birthday, Sveta 🤍</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <canvas id="sparkles"></canvas>
+  <div class="noise"></div>
+
+  <header class="hero" id="top">
+    <div class="hero-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content reveal visible">
+      <p class="eyebrow">7 AUGUST</p>
+      <h1>Happy Birthday,<br><span>Sveta</span> 🤍</h1>
+      <p class="subtitle">Самой красивой, яркой и настоящей.</p>
+      <button class="primary-btn" id="openBtn">Открыть поздравление ✨</button>
+    </div>
+    <div class="scroll-hint">листай вниз</div>
+  </header>
+
+  <main id="content">
+    <section class="section intro reveal">
+      <div class="glass-card text-card">
+        <p class="section-kicker">Сегодня твой день</p>
+        <h2>С днём рождения, Света 🎂</h2>
+        <p>
+          Хочу пожелать тебе, чтобы этот год принёс ещё больше счастливых моментов,
+          красивых путешествий, искренних улыбок и людей, рядом с которыми спокойно и хорошо.
+        </p>
+        <p>
+          Пусть сбывается всё, что для тебя действительно важно. Пусть каждый новый день
+          приносит вдохновение, тёплые встречи и приятные сюрпризы.
+        </p>
+        <p>
+          Оставайся такой же красивой, яркой и настоящей. И пусть твоя улыбка появляется как можно чаще. ❤️
+        </p>
+      </div>
+    </section>
+
+    <section class="section portrait-feature reveal">
+      <div class="portrait-frame">
+        <img src="assets/photo2.jpeg" alt="Света" />
+      </div>
+      <div class="feature-copy">
+        <p class="section-kicker">Твой новый год жизни</p>
+        <h2>Пусть он будет особенным</h2>
+        <p>
+          Больше света, свободы, красивых мест, больших желаний и поводов гордиться собой.
+          Пусть рядом остаётся только настоящее.
+        </p>
+      </div>
+    </section>
+
+    <section class="section gallery-section reveal">
+      <p class="section-kicker center">Beautiful moments</p>
+      <h2 class="center">Немного красоты ✨</h2>
+      <div class="gallery">
+        <figure class="gallery-item tall"><img src="assets/photo3.jpeg" alt="Море и путешествие"><figcaption>Путешествия</figcaption></figure>
+        <figure class="gallery-item"><img src="assets/photo1.jpeg" alt="Стильный портрет"><figcaption>Стиль</figcaption></figure>
+        <figure class="gallery-item"><img src="assets/photo4.jpeg" class="smile-photo" alt="Улыбка"><figcaption>Улыбка</figcaption></figure>
+      </div>
+    </section>
+
+    <section class="section flowers reveal">
+      <div class="flowers-grid">
+        <div class="flowers-main">
+          <img src="assets/red_roses.jpeg" alt="Красные розы" />
+          <div class="flowers-caption">
+            <p>Пусть в твоей жизни всегда будет место для красивых моментов, искренних людей и цветов, которые дарят улыбку. 🌹</p>
+          </div>
+        </div>
+        <img class="flower-small" src="assets/pink_roses.jpeg" alt="Нежные розы" />
+        <img class="flower-small" src="assets/pastel_flowers.jpeg" alt="Букет" />
+      </div>
+    </section>
+
+    <section class="section wish reveal">
+      <div class="wish-card">
+        <div class="wish-stars">✦ ✧ ✦</div>
+        <p>Иногда достаточно просто пожелать человеку счастья.</p>
+        <h2>И именно этого я желаю тебе сегодня.</h2>
+        <p class="big-wish">Будь счастлива.</p>
+        <p class="signature">С днём рождения, Света ❤️</p>
+        <button id="surpriseBtn" class="secondary-btn">Нажми сюда 😊</button>
+        <div id="surpriseText" class="surprise-text" aria-live="polite">
+          Ахах, надеюсь, этот маленький сюрприз вызвал у тебя улыбку 🫣🤍
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Благодарю за то, что остаёшься собой. 🤍</p>
+    <a href="#top">Наверх ↑</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
